@@ -13,7 +13,6 @@
 - 💼 AI Technical Lead with professional experience in AI architecture, engineering, and technical leadership.
 - 🧠 Building and evaluating Generative AI, Agentic AI, and Machine Learning solutions.
 - 👥 Leading multidisciplinary engineering teams and translating AI research into real-world applications.
-- 📫 How to reach me: [victorcf.92@gmail.com](mailto:victorcf.92@gmail.com)
 
 ## 🧠 Areas of Expertise
 
